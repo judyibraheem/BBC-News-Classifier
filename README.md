@@ -119,22 +119,26 @@ Three-fold cross-validation was also performed on the training data to examine t
 
 | Model                   | Test Accuracy |
 | ----------------------- | ------------: |
-| Multinomial Naive Bayes |        97.32% |
-| Linear SVM              |        97.32% |
+| Multinomial Naive Bayes |        95.14% |
+| Linear SVM              |        96.53% |
 
 Both models achieved the same test accuracy on the held-out test set.
 
 ### Linear SVM Classification Report
 
-| Category             | Precision |   Recall | F1-score |
-| -------------------- | --------: | -------: | -------: |
-| Business             |      0.97 |     0.97 |     0.97 |
-| Entertainment        |      0.96 |     1.00 |     0.98 |
-| Politics             |      0.98 |     0.96 |     0.97 |
-| Sport                |      0.99 |     1.00 |     0.99 |
-| Tech                 |      0.96 |     0.92 |     0.94 |
-| **Macro Average**    |  **0.97** | **0.97** | **0.97** |
-| **Weighted Average** |  **0.97** | **0.97** | **0.97** |
+### Linear SVM Classification Report
+
+| Category             | Precision | Recall | F1-score | Support |
+| -------------------- | --------: | -----: | -------: | ------: |
+| Business             |      0.94 |   0.97 |     0.96 |      67 |
+| Entertainment        |      1.00 |   0.98 |     0.99 |      53 |
+| Politics             |      0.98 |   0.96 |     0.97 |      53 |
+| Sport                |      0.94 |   1.00 |     0.97 |      68 |
+| Tech                 |      0.98 |   0.89 |     0.93 |      47 |
+| **Macro Average**    |  **0.97** | **0.96** | **0.96** | **288** |
+| **Weighted Average** |  **0.97** | **0.97** | **0.97** | **288** |
+
+**Overall Accuracy: 97% (288 test articles)**
 
 ### Cross-Validation
 
