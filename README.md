@@ -126,8 +126,6 @@ Both models achieved the same test accuracy on the held-out test set.
 
 ### Linear SVM Classification Report
 
-### Linear SVM Classification Report
-
 | Category             | Precision | Recall | F1-score | Support |
 | -------------------- | --------: | -----: | -------: | ------: |
 | Business             |      0.94 |   0.97 |     0.96 |      67 |
