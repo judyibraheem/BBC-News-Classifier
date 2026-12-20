@@ -12,6 +12,12 @@ The project uses Natural Language Processing (NLP) techniques to process news ar
 
 The final model is integrated into a Streamlit web application, allowing users to enter a news article and receive its predicted category.
 
+## Live Demo
+
+The application is deployed and publicly accessible through Streamlit Community Cloud.
+
+`Try the BBC News Classifier: https://bbc-news-category.streamlit.app/`
+
 ## Dataset
 
 The project uses the BBC News dataset (`BBC News Train.csv`), containing 1,490 news articles distributed across five categories.
